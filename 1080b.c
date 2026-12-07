@@ -10,35 +10,33 @@ Dificuldade : o principal desafio neste problema e encontra o maior valor lido
               e sua posicao.
 Uso de IA   : nao
 -------------------------------------------------------------------------- */
-
 #include <stdio.h>
 #include <stdlib.h>
 
-int main(){
-    //alocacao dinamica de memoria do vetor.
-    int *v;
-    v = malloc(100 * sizeof(int));
-    if(v == NULL){
-      printf("ERRO,falta de memoria.\n");
-      return 1;
+int main() {
+    int *v = malloc(100 * sizeof(int));
+    if (v == NULL) {
+        return 1;
     }
-    //declarando variaveis
-    int pos = 0;
-    //lendo todos os valores informados
-    for(int i = 0;i<100;i++){
-        scanf("%d",&v[i]);
+
+    for (int i = 0; i < 100; i++) {
+        scanf("%d", &v[i]);
     }
+
     int maior = v[0];
-    //encontrando o maior valor lido e a sua pos
-    for(int i = 0;i<100;i++){
-        if(maior<v[i]){
-            maior=v[i];
-            pos = i;
+    int posicao = 1;
+
+    for (int i = 1; i < 100; i++) {
+        if (v[i] > maior) {
+            maior = v[i];
+            posicao = i + 1;
         }
     }
-    printf("%d\n%d\n",maior,pos);
+
+    printf("%d\n%d\n", maior, posicao);
 
     free(v);
-  
+    return 0;
+}
     return 0;
 }
