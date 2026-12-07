@@ -18,7 +18,7 @@ int main(){
     //alocacao dinamica de memoria do vetor.
     int *v;
     v = malloc(100 * sizeof(int));
-    if(v == null){
+    if(v == NULL){
       printf("ERRO,falta de memoria.\n");
       return 1;
     }
