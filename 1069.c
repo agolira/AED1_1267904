@@ -3,7 +3,7 @@ Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : Thiago Barreto Guedes de castro Lira Junior
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1069
-Data        : 01/12/2026
+Data        : 04/12/2026
 Objetivo    : imprimir a quantidade de diamantes a serem extraidos.
 Dificuldade : facil.
 Uso de IA : nao.
