@@ -3,7 +3,7 @@ Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : Thiago Barreto Guedes de castro Lira Junior
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1557
-Data        : 01/12/2026
+Data        : 05/12/2026
 Objetivo    : imprimir para cada valor uma matriz de ordem N.
 Dificuldade : facil.
 Uso de IA : nao.
