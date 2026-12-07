@@ -4,7 +4,7 @@ Nome        : Thiago Barreto Guedes de castro Lira Junior
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1062
 Data        : 01/12/2026
-Objetivo    : o beecrowd 1062 (Trilhos), o objetivo é determinar se é possível
+Objetivo    : o objetivo é determinar se é possível
 reorganizar uma sequência de N vagões de trem.
 Dificuldade : dificil.
 Uso de IA : nao.
