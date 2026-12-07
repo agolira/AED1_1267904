@@ -10,7 +10,6 @@ Dificuldade : o principal desafio neste problema e encontra o maior valor lido
               e sua posicao.
 Uso de IA   : nao
 -------------------------------------------------------------------------- */
-
 #include <stdio.h>
 
 int main() {
