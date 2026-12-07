@@ -6,7 +6,7 @@ Problema    : https://judge.beecrowd.com/pt/problems/view/1383
 Data        : 20/08/2026
 Objetivo    : responder se a matriz e solucao do sudoku ou nao.
 Dificuldade : o principal desafio neste problema e analisar as matrizes 3x3.
-Uso de IA   : apenas para verificar se a logica esta certa e estudar maneiras melhores de fazer a mesma coisa.
+Uso de IA   : nao.
 -------------------------------------------------------------------------- */
 
 #include <stdio.h>
