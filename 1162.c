@@ -3,7 +3,7 @@ Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : Thiago Barreto Guedes de castro Lira Junior
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1062
-Data        : 01/12/2026
+Data        : 06/12/2026
 Objetivo    : criar uma rotina que descide para um dado trem com um determinado
 número de vagões, o número de trocas entre trens adjacentes que são necessárias
 para que o  trem fique ordenado.
