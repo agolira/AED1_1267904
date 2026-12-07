@@ -3,7 +3,7 @@ Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : Thiago Barreto Guedes de castro Lira Junior
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1172
-Data        : 01/12/2026
+Data        : 05/12/2026
 Objetivo    : ler uma sequência de 10 números inteiros, substituir por 1 cada
 posição que contenha 0 ou um número negativo e imprimir cada índice de 0 a 9.
 Dificuldade : facil.
