@@ -11,7 +11,7 @@ Uso de IA   : nao.
 -------------------------------------------------------------------------- */
 
 #include <stdio.h>
-#include <stdlib.h> // Necessário para a função abs()
+#include <stdlib.h>
 
 int buscaBinaria(int v[], int n, int alvo) {
   int inicio = 0;
@@ -24,10 +24,10 @@ int buscaBinaria(int v[], int n, int alvo) {
       return meio;
     }
     if (v[meio] > alvo) {
-      fim = meio - 1; // Corrigido: deve ser meio - 1 para diminuir o intervalo
+      fim = meio - 1; 
     } else {
       inicio =
-          meio + 1; // Corrigido: deve ser meio + 1 para avançar o intervalo
+          meio + 1;
     }
   }
 
@@ -37,7 +37,7 @@ int buscaBinaria(int v[], int n, int alvo) {
 int main() {
   int n, m;
   long long temp =
-      0; // Usado long long para garantir que não estoure o limite de inteiro
+      0;
 
   if (scanf("%d %d", &n, &m) != 2)
     return 0;
@@ -51,10 +51,9 @@ int main() {
   for (int i = 0; i < m; i++) {
     scanf("%d", &Ecasas[i]);
   }
+  
+  int pos_atual = 0;
 
-  int pos_atual = 0; // O carteiro começa na primeira casa (índice 0)
-
-  // Percorre cada encomenda calculando a distância percorrida
   for (int i = 0; i < m; i++) {
     int pos_destino = buscaBinaria(Ncasas, n, Ecasas[i]);
     temp += abs(pos_destino - pos_atual);
