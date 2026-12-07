@@ -1,3 +1,14 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : Thiago Barreto Guedes de castro Lira Junior
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1068
+Data        : 01/12/2026
+Objetivo    :Verificar se os parênteses de uma expressão estão corretamente
+balanceados.
+Dificuldade : dificil.
+Uso de IA   : nao.
+-------------------------------------------------------------------------- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
