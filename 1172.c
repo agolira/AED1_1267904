@@ -12,25 +12,23 @@ Uso de IA : nao.
 #include <stdio.h>
 #include <stdlib.h>
 
-int main(void) {
-  int *x = malloc(10 * sizeof(int));
-  if (x == NULL)
-    return 0;
-
-  for (int *p = x; p < x + 10; p++) {
-    if (scanf("%d", p) != 1) {
-      free(x);
-      return 0;
-    }
-    if (*p <= 0) {
+int main () {
+  int *vetor = malloc(10 * sizeof(int));
+  
+  int *p;
+  for (p = vetor; p < vetor + 10; p++) {
+    scanf("%d",p);
+    if(*p <= 0){
       *p = 1;
     }
   }
-
-  for (int *p = x; p < x + 10; p++) {
-    printf("X[%d] = %d\n", (int)(p - x), *p);
+  
+int i = 0;
+  for (p = vetor; p < vetor + 10; p++) {
+    printf("X[%d] = %d\n",i , *p);
+    i++;
   }
 
-  free(x);
+  free(vetor);
   return 0;
 }
